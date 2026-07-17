@@ -2,7 +2,7 @@
 
 ## 🚀 Live Demo
 
-(Will be added after deployment)
+https://gemini-text-summarizer-a2dpdvkczgzgmfwafqy3mf.streamlit.app
 
 ---
 
